@@ -39,6 +39,7 @@ This project follows a simple versioning approach (v1, v2, ...).
   - Comment extraction
   - LLM summarization
 - Standardize project execution via graph invocation.
+- Add LangSmith for observability.
 
 ### Changed
 - Transition from notebook execution to modular Python script.

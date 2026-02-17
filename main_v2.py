@@ -1,5 +1,5 @@
 # -------------------------------
-# thread-sense (v1)
+# thread-sense (v2)
 # -------------------------------
 
 # Import Libraries
@@ -16,7 +16,6 @@ load_dotenv()
 
 # Initialize the LLM
 llm = ChatOpenAI()
-
 
 # Define State  
 class ThreadState(TypedDict):
@@ -136,6 +135,7 @@ graph = graph_builder.compile()
 # -------------------------------
 
 url = "https://www.reddit.com/r/startups/comments/1qi1f94/salary_range_for_preseed_founders_that_just/.json"
+
 user_query = "What is average salary range for pre-seed founders that just raised their round?"
 
 # Initial state

@@ -5,6 +5,29 @@ This project follows a simple versioning approach (v1, v2, ...).
 
 ---
 
+## [v4] - 2026-02-17
+
+### Added
+- Introduce archetype detection node (`detect_archetype`).
+- Classify threads into:
+  - question-led
+  - experience-led
+  - balanced
+- Determine primary source of value (post, comments, or both).
+- Enhance extraction node to capture:
+  - Subreddit
+  - Comment count
+- Upgrade analysis prompt to:
+  - Incorporate thread archetype
+  - Adjust reasoning style dynamically
+  - Adapt emphasis based on primary source of value.
+
+### Changed
+- Shift from uniform analysis to archetype-aware reasoning.
+- Introduce system + human structured prompt format for clearer separation of reasoning and content.
+
+---
+
 ## [v3] - 2026-02-16
 
 ### Added

@@ -1,5 +1,5 @@
 # -------------------------------
-# thread-sense (v1)
+# thread-sense (v3)
 # -------------------------------
 
 # Import Libraries
@@ -17,14 +17,13 @@ load_dotenv()
 # Initialize the LLM
 llm = ChatOpenAI()
 
-
 # Define State  
 class ThreadState(TypedDict):
     user_query: str
     url: str
     title: str
     description: str
-    all_comments: List[str]
+    all_comments: List[Dict]
     filtered_comments: List[Dict] 
     comment_context: str
     insight: str
@@ -80,7 +79,7 @@ def extract_comment_data(comment_listing):
     return extracted
 
 # -------------------------------
-# Prompt Template (Analyze)
+# Prompt Template - Analyze 
 # -------------------------------
 analyze_prompt = ChatPromptTemplate.from_template(
     """
@@ -196,10 +195,11 @@ graph = graph_builder.compile()
 
 
 # -------------------------------
-# Test the workflow
+# Test
 # -------------------------------
 
 url = "https://www.reddit.com/r/startups/comments/1qi1f94/salary_range_for_preseed_founders_that_just"
+
 user_query = "What is average salary range for pre-seed founders that just raised their round?"
 
 # Initial state
